@@ -1,2 +1,4 @@
-# BabysFirstAndroidApp
-Testing stuff out until I'm comfy enough to make it real
+# KitchenComb
+Come see what all the buzz is about!
+
+(This is my first time trying to make a mobile app, using Android because Apple sucks)
