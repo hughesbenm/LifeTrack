@@ -6,7 +6,7 @@ export default function Index() {
 	const [pantryClicked, setPantryClicked] = useState<boolean>(false);
 
 	return (
-		<View style={styles.container}>
+		<View className={"flex-1"}>
 			{cookbookClicked && <View>
 				<Button title={"Create"} />
 				<Button title={"View"} />
@@ -22,11 +22,3 @@ export default function Index() {
 		</View>
 	);
 }
-
-const styles = StyleSheet.create({
-	container: {
-		flex: 1,
-		alignItems: "center",
-		justifyContent: "center",
-	},
-});

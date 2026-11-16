@@ -8,13 +8,12 @@
 		"scheme": "kitchencomb",
 		"userInterfaceStyle": "automatic",
 		"ios": {
-			"icon": "./assets/expo.icon"
+			"icon": "./assets/images/KitchenCombLogo1.png"
 		},
 		"android": {
 			"adaptiveIcon": {
 				"backgroundColor": "#E6F4FE",
 				"foregroundImage": "./assets/images/KitchenCombLogo1.png",
-				"backgroundImage": "./assets/images/KitchenCombLogo1.png",
 				"monochromeImage": "./assets/images/KitchenCombLogo1.png"
 			},
 			"predictiveBackGestureEnabled": false,
