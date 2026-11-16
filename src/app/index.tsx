@@ -1,17 +1,32 @@
-import { Text, View, StyleSheet } from "react-native";
+import { useState } from "react";
+import { Text, View, StyleSheet, Button, Pressable } from "react-native";
 
 export default function Index() {
-  return (
-    <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
-    </View>
-  );
+	const [cookbookClicked, setCookbookClicked] = useState<boolean>(false);
+	const [pantryClicked, setPantryClicked] = useState<boolean>(false);
+
+	return (
+		<View style={styles.container}>
+			{cookbookClicked && <View>
+				<Button title={"Create"} />
+				<Button title={"View"} />
+				<Button title={"Cook"} />
+			</View>}
+			<Button title={"Cookbook"} onPress={() => setCookbookClicked(prev => !prev)} />
+			<Button title={"Pantry"} onPress={() => setPantryClicked(prev => !prev)} />
+			{pantryClicked && <View>
+				<Pressable className={"test"} />
+				<Button title={"View"} />
+				<Button title={"Shop"} />
+			</View>}
+		</View>
+	);
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: "center",
-    justifyContent: "center",
-  },
+	container: {
+		flex: 1,
+		alignItems: "center",
+		justifyContent: "center",
+	},
 });
