@@ -12,7 +12,7 @@ export default function Home() {
 				<Pressable>
 					<Text>Create</Text>
 				</Pressable>
-				<Pressable>
+				<Pressable onPress={() => { router.push("/recipes") }}>
 					<Text>View</Text>
 				</Pressable>
 				<Pressable>
