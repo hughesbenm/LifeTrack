@@ -7,7 +7,6 @@ import {
 	uniqueIndex,
 	type AnySQLiteColumn,
 } from "drizzle-orm/sqlite-core";
-import { randomUUID } from "expo-crypto";
 
 export const ingredients = sqliteTable(
 	"ingredients",
